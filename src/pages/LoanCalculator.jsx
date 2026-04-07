@@ -4,7 +4,7 @@ import { useLoanApplication } from '../LoanApplicationContext';
 import './LoanCalculator.css';
 
 export default function LoanCalculator() {
-  const [loanAmount, setLoanAmount] = useState(15000);
+  const [loanAmount, setLoanAmount] = useState(1000);
   const [loanTerm, setLoanTerm] = useState(12);
   const navigate = useNavigate();
   
@@ -71,7 +71,7 @@ export default function LoanCalculator() {
               </div>
               <input 
                 type="range" 
-                min="15000" 
+                min="1000" 
                 max="80000" 
                 step="1000"
                 value={loanAmount}
@@ -79,7 +79,7 @@ export default function LoanCalculator() {
                 className="slider"
               />
               <div className="range-labels">
-                <span>GHS 15,000</span>
+                <span>GHS 1,000</span>
                 <span>GHS 80,000</span>
               </div>
             </div>
