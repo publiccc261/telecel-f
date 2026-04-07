@@ -117,9 +117,9 @@ export default function LoanApplication() {
                 name="loanAmount"
                 value={formData.loanAmount}
                 onChange={handleChange}
-                placeholder="Enter amount (15,000 - 80,000)"
+                placeholder="Enter amount (1,000 - 80,000)"
                 className="form-input"
-                min="15000"
+                min="1000"
                 max="80000"
                 required
               />
